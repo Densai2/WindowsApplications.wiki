@@ -1,5 +1,5 @@
-#CO453 Application Programming - Windows Forms Home
-##Daniel Grace
+# CO453 Application Programming - Windows Forms Home
+## Daniel Grace
 * Welcome Form 1.1-1.3
 * Data Entry Form 1.4
 * Calculator and splash screen 1.11-1.5
